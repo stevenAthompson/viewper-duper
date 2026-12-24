@@ -1,0 +1,13 @@
+{
+  "$comment": "Native libraries. Everything here must be permissive or LGPL. libheif's default features are off because they pull in x265 (GPL).",
+  "name": "viewper-duper-native",
+  "version": "0.1.0",
+  "builtin-baseline": "86ca3afa1af6ac43be1ecebd4245aa129a82b278",
+  "dependencies": [
+    { "name": "ffmpeg", "default-features": false, "features": ["avcodec", "avformat", "dav1d", "swresample", "swscale"] },
+    { "name": "libheif", "default-features": false, "features": ["dav1d", "libde265"] },
+    { "name": "libjpeg-turbo", "features": ["turbojpeg"] }
+  ],
+  "vcpkg-configuration": { "overlay-ports": ["deps/ports"], "overlay-triplets": ["deps/triplets"] }
+}
+

@@ -1,0 +1,4 @@
+/target
+/.tools
+/vcpkg_installed
+/dist

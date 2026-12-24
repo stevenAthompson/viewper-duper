@@ -1,0 +1,11 @@
+# Points the build at the native libraries made by vcpkg (see BUILDING.md).
+[env]
+FFMPEG_DIR = { value = ".tools/installed/x64-windows-viewer", relative = true }
+LIBCLANG_PATH = "C:\\Program Files\\LLVM\\bin"
+TURBOJPEG_SOURCE = "explicit"
+TURBOJPEG_DYNAMIC = "1"
+TURBOJPEG_LIB_DIR = { value = ".tools/installed/x64-windows-viewer/lib", relative = true }
+TURBOJPEG_INCLUDE_DIR = { value = ".tools/installed/x64-windows-viewer/include", relative = true }
+VCPKG_ROOT = { value = ".tools", relative = true } # holds an empty .vcpkg-root file, so build scripts look in .tools/installed
+VCPKGRS_TRIPLET = "x64-windows-viewer"
+VCPKGRS_DYNAMIC = "1"

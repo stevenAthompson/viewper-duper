@@ -1,0 +1,12 @@
+[package]
+name = "video"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[lints]
+workspace = true
+[dependencies]
+ffmpeg-sys-next = { version = "9.1", default-features = false, features = ["avcodec", "avformat", "swresample", "swscale"] }
+cpal = "0.18"
+parking_lot.workspace = true
+windows = { workspace = true, features = ["Win32_Graphics_Direct3D12", "Win32_Graphics_Dxgi_Common", "Win32_Foundation"] }

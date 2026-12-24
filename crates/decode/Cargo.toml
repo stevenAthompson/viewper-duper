@@ -1,0 +1,22 @@
+[package]
+name = "decode"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[lints]
+workspace = true
+[dependencies]
+rayon.workspace = true
+image = { version = "0.25", default-features = false, features = ["png", "bmp", "gif", "ico", "tga", "rayon"] }
+tiff = "0.11"
+turbojpeg = { version = "1.6", default-features = false }
+libwebp-sys = "0.14"
+libheif-rs = "3.1"
+jxl-oxide = { version = "0.12", features = ["moxcms"] }
+moxcms = "0.9"
+fast_image_resize = { version = "6", features = ["rayon"] }
+kamadak-exif = "0.6"
+memchr = "2"
+roxmltree = "0.21"
+resvg = { version = "0.51", default-features = false, features = ["svgz", "text", "system-fonts", "raster-images"] }
+rawler = "0.8"

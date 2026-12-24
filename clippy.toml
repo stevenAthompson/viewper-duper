@@ -1,0 +1,21 @@
+# View-only rule (SPEC section 6): only crates/storage may write. It has its own clippy.toml without this list.
+disallowed-methods = [
+  { path = "std::fs::write", reason = "only crates/storage may write" },
+  { path = "std::fs::rename", reason = "only crates/storage may write" },
+  { path = "std::fs::copy", reason = "only crates/storage may write" },
+  { path = "std::fs::remove_file", reason = "only crates/storage may write" },
+  { path = "std::fs::remove_dir", reason = "only crates/storage may write" },
+  { path = "std::fs::remove_dir_all", reason = "only crates/storage may write" },
+  { path = "std::fs::create_dir", reason = "only crates/storage may write" },
+  { path = "std::fs::create_dir_all", reason = "only crates/storage may write" },
+  { path = "std::fs::hard_link", reason = "only crates/storage may write" },
+  { path = "std::fs::set_permissions", reason = "only crates/storage may write" },
+  { path = "std::fs::File::create", reason = "only crates/storage may write" },
+  { path = "std::fs::File::create_new", reason = "only crates/storage may write" },
+  { path = "std::fs::File::options", reason = "use files::open_read" },
+  { path = "std::fs::OpenOptions::write", reason = "only crates/storage may write" },
+  { path = "std::fs::OpenOptions::append", reason = "only crates/storage may write" },
+  { path = "std::fs::OpenOptions::create", reason = "only crates/storage may write" },
+  { path = "std::fs::File::open", reason = "use files::open_read, which refuses online-only and WebDAV files" },
+  { path = "std::fs::read", reason = "use files::open_read, which refuses online-only and WebDAV files" },
+]

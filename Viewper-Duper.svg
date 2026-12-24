@@ -1,0 +1,45 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" role="img" aria-labelledby="title">
+<title id="title">Viewper Duper</title>
+<defs>
+ <linearGradient id="edge" x2=".6" y2="1"><stop stop-color="#0d0d37"/><stop offset=".54" stop-color="#151145"/><stop offset=".87" stop-color="#382a91"/><stop offset="1" stop-color="#211465"/></linearGradient>
+ <radialGradient id="paper" cx=".5" cy=".41" r=".7"><stop stop-color="white"/><stop offset=".71" stop-color="#fff8e5"/><stop offset=".88" stop-color="#fbead1"/><stop offset=".96" stop-color="#fbdcc1"/><stop offset="1" stop-color="#e3bfa8"/></radialGradient>
+ <linearGradient id="lower" x2=".12" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset=".68" stop-color="#fffdf6" stop-opacity=".3"/><stop offset="1" stop-color="#ffc08e" stop-opacity=".69"/></linearGradient>
+ <linearGradient id="sky" x1=".3" y1="0" x2=".52" y2="1"><stop stop-color="#00b8d5"/><stop offset=".65" stop-color="#0edff4"/><stop offset="1" stop-color="#19f3fa"/></linearGradient>
+ <linearGradient id="mint" x2=".2" y2="1"><stop stop-color="#a0ffdd"/><stop offset=".56" stop-color="#63edc0"/><stop offset="1" stop-color="#0bcaa1"/></linearGradient>
+ <linearGradient id="teal" x1=".26" x2=".74" y2="1"><stop stop-color="#039b9e"/><stop offset=".57" stop-color="#037885"/><stop offset="1" stop-color="#004957"/></linearGradient>
+ <radialGradient id="sun" cx=".32" cy=".17" r=".85"><stop stop-color="#fff990"/><stop offset=".36" stop-color="#ffe613"/><stop offset=".72" stop-color="#ffc000"/><stop offset="1" stop-color="#ff9d00"/></radialGradient>
+ <radialGradient id="eye" cx=".62" cy=".23" r=".8"><stop stop-color="white"/><stop offset=".46" stop-color="#fffef9"/><stop offset=".72" stop-color="#fff3e0"/><stop offset=".9" stop-color="#f2d7c4"/><stop offset="1" stop-color="#dbbbae"/></radialGradient>
+ <linearGradient id="ink" x2=".8" y2="1"><stop stop-color="#0a0b30"/><stop offset=".55" stop-color="#12113e"/><stop offset="1" stop-color="#0c0a30"/></linearGradient>
+ <path id="frame" d="M112 442 Q109 324 234 306 L926 215 Q1032 201 1045 310 L1132 965 Q1147 1107 1006 1122 L337 1205 Q203 1220 189 1089Z"/>
+ <clipPath id="crop"><use xlink:href="#frame"/></clipPath>
+ <clipPath id="photo"><path d="M184 478 Q178 424 233 416 L926 331 Q964 326 969 369 L1041 877 Q1048 917 1009 921 L294 1002 Q247 1007 244 964Z"/></clipPath>
+</defs>
+<g id="print">
+ <path fill="url(#ink)" d="M81 462 Q64 303 220 282 L924 187 C1020 174 1081 235 1093 326 L1178 965 Q1197 1152 1021 1176 L341 1245 Q177 1261 157 1104Z"/>
+ <path fill="url(#edge)" d="M110 446 L980 211 Q1063 227 1075 325 L1164 967 Q1180 1140 1019 1163 L338 1235 Q188 1249 169 1098Z"/>
+ <use xlink:href="#frame" fill="url(#paper)"/>
+ <g clip-path="url(#crop)">
+  <path fill="url(#lower)" d="M148 910L1119 792L1178 1120L197 1252Z"/>
+  <path fill="white" opacity=".78" d="M136 394 Q163 322 240 310L343 297L345 312Q201 327 151 399Q137 408 136 394M806 232L937 214Q1025 208 1041 294Q1012 220 933 236L812 249Z"/>
+  <path fill="#d59679" opacity=".26" d="M190 1085Q219 1216 345 1184L1003 1107Q1136 1095 1130 957L1155 1124L204 1247Z"/>
+  <path fill="white" d="M238 917L1034 824Q1066 928 1013 931L288 1016Q242 1021 238 917"/>
+ </g>
+</g>
+<g id="landscape" clip-path="url(#photo)">
+ <path fill="#004453" d="M170 320H1060V1020H170Z"/>
+ <path fill="url(#sky)" d="M182 482Q184 432 237 427L925 341Q952 338 957 372L1041 974L235 1020Z"/>
+ <ellipse cx="370" cy="554" rx="125" ry="120" transform="rotate(-19 370 554)" fill="url(#sun)"/>
+ <path fill="url(#mint)" stroke="#b0ffe3" stroke-width="2" d="M211 821 C339 710 351 681 424 732L656 873L532 1014L212 1019Z"/>
+ <path fill="url(#teal)" d="M418 1008C547 886 771 666 847 614Q877 590 913 613Q959 639 1032 696L1058 950Z"/>
+</g>
+<path id="smile" fill="none" stroke="#100d39" stroke-width="44" stroke-linecap="round" d="M540 1040C594 1111 712 1117 763 1016"/>
+<g id="eyes" fill="url(#ink)">
+ <path d="M331 274C337 149 470 43 599 141C672 -34 914 -27 914 185C908 296 771 376 655 307Q641 300 634 316C549 454 342 403 331 274Z"/>
+ <ellipse fill="url(#eye)" cx="491" cy="256" rx="136" ry="123" transform="rotate(-42 491 256)"/>
+ <ellipse cx="555" cy="260" rx="63" ry="76" transform="rotate(19 555 260)"/>
+ <ellipse fill="#fff" cx="591" cy="221" rx="25" ry="19" transform="rotate(43 591 221)"/>
+ <ellipse fill="url(#eye)" cx="756" cy="177" rx="135" ry="132" transform="rotate(-12 756 177)"/>
+ <ellipse cx="813" cy="178" rx="67" ry="77" transform="rotate(15 813 178)"/>
+ <ellipse fill="#fff" cx="841" cy="136" rx="26" ry="18" transform="rotate(43 841 136)"/>
+</g>
+</svg>
